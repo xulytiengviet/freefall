@@ -1,5 +1,7 @@
 # Freefall for Windows
 
+> **Freefall VN** · [Bản cài, giao diện tiếng Việt và cách thiết lập DeepSeek](desktop/). The optional Vietnamese desktop client uses a separate per-user installer. The Rust client and MSI below are unchanged.
+
 The Windows client: the shared Rust core (`../core`) plus real Windows
 backends. One binary, `freefall-windows`, talks to the brain over the loopback
 WebSocket like the macOS app does.

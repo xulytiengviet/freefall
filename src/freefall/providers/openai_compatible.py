@@ -9,7 +9,6 @@ from urllib.parse import urlsplit
 from ..commands import model_space
 from ..config import _is_loopback
 from ..redact import redact_provider_text
-from ._http import sse_json
 from .base import Frame, Message, ProviderError, StreamTiming, ToolSpec
 
 OLLAMA_PORT = 11434
@@ -91,6 +90,9 @@ class OpenAICompatibleProvider:
         tools: Sequence[ToolSpec] = (),
         max_tokens: int = 800,
     ) -> AsyncIterator[str]:
+        # Keep payload construction usable in the stdlib-only Windows client.
+        from ._http import sse_json
+
         if not self.base_url:
             raise ProviderError(f"no base URL for {self.vendor}")
         self.timing = StreamTiming()

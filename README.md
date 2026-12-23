@@ -1,3 +1,28 @@
+# Freefall VN cho Windows
+
+**Chỉ cần nói, nó sẽ khớp.** Chọn cửa sổ, nói “Trỏ vào ô tìm kiếm” và kiểm tra vòng tròn đỏ. Freefall VN chỉ điều khiển chuột sau khi bạn xác nhận. Có thể hỏi về nội dung cửa sổ và nghe trả lời bằng tiếng Việt.
+
+**[Tải bộ cài Windows 10/11](https://github.com/xulytiengviet/freefall/raw/refs/heads/main/clients/windows/desktop/download/Freefall-VN-0.3.0-vn.1-Windows.zip)** · [Hướng dẫn và mã nguồn](clients/windows/desktop/) · [SHA-256](clients/windows/desktop/download/SHA256SUMS) · [Tạo khóa DeepSeek](https://platform.deepseek.com/api_keys)
+
+1. Giải nén ZIP và mở **Cai-dat.cmd**. Cần Python 3.11+ có Tk. Bộ cài đề nghị cài Python qua WinGet nếu máy còn thiếu.
+2. Chọn **Nhập khóa API** → **Kiểm tra** → **Dùng khóa này**. Chọn cửa sổ, kiểm tra ảnh và cho phép gửi tới DeepSeek.
+3. Nhấn **Ctrl + Alt + Space** để nói, nhấn lại để gửi. Dùng **Esc** để hủy. Có thể gõ lệnh bằng **Ctrl + Enter**.
+
+Bản thử nghiệm 0.3.0-vn.1 của **xulytiengviet/freefall** chưa ký số. DeepSeek có thể tính phí cho âm thanh, hình ảnh và văn bản gửi qua Internet. Giao diện này hỗ trợ từng thao tác trỏ, bấm trái hoặc cuộn sau xác nhận. Hãy kiểm tra ảnh để tránh chia sẻ dữ liệu riêng tư.
+
+<details>
+<summary>Xem giao diện tiếng Việt</summary>
+
+![Giao diện Freefall VN trong môi trường kiểm thử Tk](clients/windows/desktop/preview.png)
+
+</details>
+
+---
+
+## Upstream Freefall
+
+The documentation below describes the original cross-platform project and its own releases. The Vietnamese Windows desktop build above is maintained separately by this fork.
+
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/freefall-logo-dark.png">

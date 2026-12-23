@@ -20,17 +20,16 @@ means the service detects it.
 from __future__ import annotations
 
 import base64
-import io
 import ipaddress
 import math
 import re
 import time
-import wave
 from typing import Protocol
 
 import httpx
 
 from ..config import Config, split_spec
+from ..pcm import pcm_to_wav
 from ..providers._http import _safe_error_text, client
 from .local_speech import LocalSpeechError, LocalTranscription, is_local
 
@@ -41,6 +40,7 @@ LOCAL_DEFAULT_MODEL = "whisper-1"  # whisper.cpp ignores the name; faster-whispe
 # Codes for the languages the docs and the app offer. Any ISO 639-1 code works.
 LANGUAGES = {
     "en": "English",
+    "vi": "Vietnamese",
     "es": "Spanish",
     "fr": "French",
     "de": "German",
@@ -103,16 +103,6 @@ class STT(Protocol):
     name: str
 
     async def transcribe(self, pcm: bytes, rate: int) -> str: ...
-
-
-def pcm_to_wav(pcm: bytes, rate: int) -> bytes:
-    buf = io.BytesIO()
-    with wave.open(buf, "wb") as w:
-        w.setnchannels(1)
-        w.setsampwidth(2)
-        w.setframerate(rate)
-        w.writeframes(pcm)
-    return buf.getvalue()
 
 
 # Local OpenAI-compatible servers (LiteLLM, vLLM, faster-whisper-server, ...)

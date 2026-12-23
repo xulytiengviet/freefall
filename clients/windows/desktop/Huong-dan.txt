@@ -1,0 +1,38 @@
+FREEFALL VN • WINDOWS 10 / 11
+Chỉ cần nói, nó sẽ khớp.
+
+1. Giải nén toàn bộ ZIP. Mở Cai-dat.cmd. Nếu máy chưa có Python 3.11+ có Tk,
+   chọn Y để WinGet cài Python 3.12 cho tài khoản hiện tại. Không cần pip, GPU
+   riêng hay tải mô hình. Nếu thiếu WinGet, dùng https://www.python.org/downloads/windows/
+   rồi mở lại Cai-dat.cmd. Cài xong ứng dụng tự mở.
+2. Bấm Nhập khóa API. Lấy khóa của riêng bạn ở https://platform.deepseek.com/api_keys
+   rồi dán vào ô. Chọn Kiểm tra, sau đó Dùng khóa này. Có thể ghi nhớ bằng
+   Windows Credential Manager. Không đưa khóa vào tệp hay gửi cho người khác.
+3. Mở cửa sổ cần dùng, giữ cửa sổ đó không thu nhỏ. Bấm Làm mới, chọn tên cửa sổ.
+   Kiểm tra ảnh xem trước. Đóng thông tin nhạy cảm trước khi chia sẻ. Mặc định
+   Chỉ hỏi không chụp ảnh. Không sử dụng cho mật khẩu, ngân hàng hoặc thanh toán.
+4. Đánh dấu đồng ý cho gửi dữ liệu tới DeepSeek. Bấm Bắt đầu nói hoặc dùng
+   Ctrl + Alt + Space. Nói “Trỏ chuột vào ô tìm kiếm”. Nhấn lần nữa để gửi.
+   Tối đa 25 giây. Có thể gõ và nhấn Ctrl + Enter thay cho mic.
+5. Kiểm tra vòng tròn đỏ và ảnh phóng to. Bấm Xác nhận để thực hiện đúng một
+   lần. Giữ yên chuột khi ứng dụng chuyển cửa sổ. Nếu sai, nhấn Esc. Chụp lại
+   sau khi nội dung thay đổi. Nghe trả lời sẽ gửi văn bản phản hồi để đọc.
+   Trong Cài đặt API có hai giọng Stella và Tide. Mỗi dịch vụ có thể tính phí.
+
+Ứng dụng chỉ gửi ảnh vùng nội dung của cửa sổ đã chọn, yêu cầu và bản ghi
+nếu sử dụng mic. Văn bản trong ảnh có thể chứa thông tin nhạy cảm. Ảnh và
+âm thanh không được ứng dụng ghi ra tệp. Esc hủy việc đang chờ, không thể
+thu hồi dữ liệu đã gửi hoặc hoàn tác cú bấm. Không có dịch vụ chạy nền.
+
+Nếu mic không hoạt động, chọn mic mặc định và cho phép ứng dụng máy tính dùng
+mic trong Cài đặt Windows. Tùy cửa sổ, PrintWindow có thể trả về ảnh đen hoặc
+thiếu nội dung, nhất là ứng dụng tăng tốc GPU, video bảo vệ hoặc cửa sổ chạy
+quyền quản trị. Không xác nhận nếu ảnh không khớp. API cần Internet và số dư
+DeepSeek. 401 báo lỗi khóa, 402 báo số dư, 429 báo giới hạn yêu cầu.
+
+Mở lại bằng lối tắt Freefall VN trên Desktop hoặc Start. Gỡ qua Start →
+Go cai dat Freefall VN. Khóa lưu trong Windows sẽ được xóa. Biến môi trường
+DEEPSEEK_API_KEY do bạn tự đặt và Python được giữ nguyên.
+
+Đây là bản thử nghiệm của xulytiengviet/freefall, chưa ký số.
+Nguồn và hướng dẫn tại https://github.com/xulytiengviet/freefall
